@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные -->
+    <string name="app_name">Авторасходы</string>
+    <string name="expenses_title">Учет расходов на авто</string>
+    <string name="search_expenses">Поиск расходов</string>
+    <string name="no_expenses">Нет данных о расходах</string>
+
+    <!-- Категории расходов -->
+    <string name="category_all">Все категории</string>
+    <string name="category_fuel">Топливо</string>
+    <string name="category_repair">Ремонт</string>
+    <string name="category_insurance">Страховка</string>
+    <string name="category_wash">Мойка</string>
+    <string name="category_fines">Штрафы</string>
+    <string name="category_tires">Шины</string>
+    <string name="category_oil">Масло</string>
+    <string name="category_service">ТО</string>
+    <string name="category_parking">Парковка</string>
+    <string name="category_other">Прочее</string>
+
+    <!-- Навигация -->
+    <string name="nav_expenses">Расходы</string>
+    <string name="nav_add">Добавить</string>
+    <string name="nav_reports">Отчеты</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Заголовки -->
+    <string name="my_expenses">Мои расходы</string>
+    <string name="expense_category">Категория</string>
+    <string name="expense_amount">Сумма</string>
+    <string name="expense_date">Дата</string>
+    <string name="expense_odometer">Пробег</string>
+    <string name="expense_car_plate">Гос номер</string>
+    <string name="expense_description">Описание</string>
+    <string name="add_expense_button">Добавить расход</string>
+    <string name="save_expense">Сохранить</string>
+    <string name="delete_expense">Удалить</string>
+    <string name="edit_expense">Редактировать</string>
+
+    <!-- Статистика -->
+    <string name="total_month">За месяц</string>
+    <string name="total_week">За неделю</string>
+    <string name="top_category">Чаще всего</string>
+    <string name="recent_expenses">Последние расходы</string>
+    <string name="monthly_summary">Сводка за месяц</string>
+    <string name="category_distribution">Распределение по категориям</string>
+
+    <!-- Профиль -->
+    <string name="profile_title">Профиль</string>
+    <string name="guest_message">Чтобы продолжить, войдите в аккаунт</string>
+    <string name="login_register_button">Войти / Зарегистрироваться</string>
+    <string name="full_name">ФИО</string>
+    <string name="email">Email</string>
+    <string name="phone">Телефон</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="login_button">Войти</string>
+    <string name="have_account">Уже есть аккаунт? Войти</string>
+    <string name="no_account">Нет аккаунта? Зарегистрироваться</string>
+    <string name="logout">Выйти</string>
+    <string name="logout_confirmation">Вы уверены, что хотите выйти?</string>
+
+    <!-- Редактирование профиля -->
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="edit_profile_title">Редактирование профиля</string>
+    <string name="no_middle_name">Нет отчества</string>
+    <string name="enter_date_hint">Введите дату (дд.мм.гггг)</string>
+    <string name="enter_phone_hint">Введите номер телефона</string>
+    <string name="enter_email_hint">Введите email</string>
+
+    <!-- Поля формы расхода -->
+    <string name="hint_amount">Сумма</string>
+    <string name="hint_date">Дата</string>
+    <string name="hint_description">Описание</string>
+    <string name="hint_odometer">Пробег (км)</string>
+    <string name="hint_car_plate">Гос номер</string>
+    <string name="hint_category">Категория</string>
+    <string name="hint_receipt">Чек (фото)</string>
+
+    <!-- Сообщения -->
+    <string name="error_no_internet">Нет подключения к интернету</string>
+    <string name="error_auth">Требуется авторизация</string>
+    <string name="success_saved">Расход сохранен</string>
+    <string name="success_deleted">Расход удален</string>
+    <string name="error_required_field">Заполните обязательное поле</string>
+    <string name="error_invalid_amount">Введите корректную сумму</string>
+
+    <!-- Отчеты -->
+    <string name="reports_title">Отчеты</string>
+    <string name="monthly_report">Отчет за месяц</string>
+    <string name="category_report">Отчет по категориям</string>
+    <string name="export_report">Экспорт отчета</string>
+    <string name="total_expenses">Всего расходов</string>
+    <string name="average_per_month">Среднее в месяц</string>
+
+    <!-- Общие -->
+    <string name="ok">OK</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="confirm">Подтвердить</string>
+    <string name="back">Назад</string>
+    <string name="loading">Загрузка...</string>
+    <string name="error">Ошибка</string>
+    <string name="success">Успешно</string>
+
+    <!-- Уведомления -->
+    <string name="notification_channel_name">🔔 Уведомления о расходах</string>
+    <string name="notification_channel_description">Уведомления о напоминаниях ТО и больших расходах</string>
+
+    <!-- Фильтры -->
+    <string name="filter_by_category">Фильтр по категории</string>
+    <string name="filter_by_date">Фильтр по дате</string>
+    <string name="apply_filters">Применить фильтры</string>
+    <string name="clear_filters">Очистить фильтры</string>
+
+    <!-- Действия -->
+    <string name="action_view_details">Посмотреть детали</string>
+    <string name="action_take_photo">Сделать фото</string>
+    <string name="action_view_receipt">Посмотреть чек</string>
+
+    <!-- Старые строки (оставляем для совместимости, но не используем) -->
+    <string name="nav_courses">Курсы</string>
+    <string name="nav_my_learning">Мое обучение</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_help">Помощь</string>
+</resources>

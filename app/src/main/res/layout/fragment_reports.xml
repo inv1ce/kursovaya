@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <!-- Заголовок -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📊 Отчеты"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#2196F3"
+        android:paddingBottom="24dp"
+        android:background="#E3F2FD"
+        android:padding="16dp"
+        android:elevation="2dp" />
+
+    <!-- Индикатор загрузки -->
+    <TextView
+        android:id="@+id/tvLoading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏳ Загрузка отчетов..."
+        android:textSize="16sp"
+        android:textColor="#2196F3"
+        android:gravity="center"
+        android:padding="32dp"
+        android:background="#F8FBFF"
+        android:visibility="gone" />
+
+    <!-- Сводная статистика -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:padding="24dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#FFFFFF">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📈 Общая статистика"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2196F3"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Общая сумма -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp"
+            android:paddingVertical="12dp"
+            android:background="#F8FBFF">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="💰 Общая сумма:"
+                android:textSize="16sp"
+                android:textColor="#757575"
+                android:paddingStart="16dp" />
+
+            <TextView
+                android:id="@+id/tvTotalExpenses"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 ₽"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2196F3"
+                android:paddingEnd="16dp" />
+
+        </LinearLayout>
+
+        <!-- Среднее в месяц -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp"
+            android:paddingVertical="12dp"
+            android:background="#F8FBFF">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="📅 Среднее в месяц:"
+                android:textSize="16sp"
+                android:textColor="#757575"
+                android:paddingStart="16dp" />
+
+            <TextView
+                android:id="@+id/tvMonthlyAverage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 ₽"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#4CAF50"
+                android:paddingEnd="16dp" />
+
+        </LinearLayout>
+
+        <!-- Самая частая категория -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp"
+            android:paddingVertical="12dp"
+            android:background="#F8FBFF">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🏷️ Чаще всего:"
+                android:textSize="16sp"
+                android:textColor="#757575"
+                android:paddingStart="16dp" />
+
+            <TextView
+                android:id="@+id/tvMostExpensiveCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Нет данных"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#03A9F4"
+                android:paddingEnd="16dp" />
+
+        </LinearLayout>
+
+        <!-- Количество записей -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="12dp"
+            android:background="#F8FBFF">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="📝 Количество записей:"
+                android:textSize="16sp"
+                android:textColor="#757575"
+                android:paddingStart="16dp" />
+
+            <TextView
+                android:id="@+id/tvTotalCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#795548"
+                android:paddingEnd="16dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Кнопки действий -->
+    <Button
+        android:id="@+id/btnRefresh"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🔄 Обновить"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/button_blue_gradient"
+        android:textStyle="bold"
+        android:elevation="2dp" />
+
+    <!-- КНОПКА СОЗДАНИЯ PDF -->
+    <Button
+        android:id="@+id/btnCreatePdf"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📄 Создать PDF отчет"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_blue_gradient"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:elevation="2dp" />
+
+    <!-- КНОПКА ПЕРЕХОДА К PDF ОТЧЕТАМ -->
+    <Button
+        android:id="@+id/btnPdfReports"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📊 Управление PDF отчетами"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_blue_gradient"
+        android:textStyle="bold"
+        android:elevation="2dp" />
+
+</LinearLayout>

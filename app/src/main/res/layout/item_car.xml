@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/card_background_blue"
+    android:padding="20dp"
+    android:layout_margin="8dp"
+    android:elevation="4dp">
+
+    <!-- Основная информация -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚗"
+            android:textSize="36sp"
+            android:layout_marginEnd="20dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvCarPlate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="А123БВ77"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#2196F3" />
+
+            <TextView
+                android:id="@+id/tvCarInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Модель • Год"
+                android:textSize="14sp"
+                android:textColor="#757575"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvExpensesCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5 расходов"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/chip_background_blue"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp"
+            android:elevation="2dp" />
+
+    </LinearLayout>
+
+    <!-- Статистика -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:background="#F8FBFF"
+        android:padding="12dp"
+        android:elevation="1dp">
+
+        <TextView
+            android:id="@+id/tvTotalSpent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Всего: 25 000 ₽"
+            android:textSize="14sp"
+            android:textColor="#4CAF50"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/item_tvLastExpense"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Последний: 15.01"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:gravity="end" />
+
+    </LinearLayout>
+
+    <!-- Кнопки действий -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/item_btnEditCar"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:text="✏️ Редактировать"
+            android:textSize="14sp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/button_outline_blue"
+            android:textColor="#03A9F4" />
+
+        <Button
+            android:id="@+id/item_btnDeleteCar"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:text="🗑️ Удалить"
+            android:textSize="14sp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/button_outline_blue"
+            android:textColor="#F44336" />
+
+    </LinearLayout>
+
+</LinearLayout>

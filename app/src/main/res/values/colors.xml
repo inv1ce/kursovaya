@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Отсутствующие цвета из старого проекта -->
+    <color name="holo_blue_light">#FF33B5E5</color>
+    <color name="holo_red_light">#FFFF4444</color>
+    <color name="gray_light">#FFCCCCCC</color>
+    <color name="holo_green_light">#FF99CC00</color>
+    <color name="holo_orange_light">#FFFFBB33</color>
+
+    <!-- Цвета для категорий расходов -->
+    <color name="color_fuel">#2196F3</color> <!-- Синий -->
+    <color name="color_repair">#F44336</color> <!-- Красный -->
+    <color name="color_insurance">#4CAF50</color> <!-- Зеленый -->
+    <color name="color_wash">#00BCD4</color> <!-- Голубой -->
+    <color name="color_fines">#9C27B0</color> <!-- Фиолетовый -->
+    <color name="color_tires">#795548</color> <!-- Коричневый -->
+    <color name="color_oil">#607D8B</color> <!-- Серый -->
+    <color name="color_service">#FF9800</color> <!-- Оранжевый -->
+    <color name="color_parking">#FFC107</color> <!-- Желтый -->
+    <color name="color_other">#9E9E9E</color> <!-- Серый -->
+
+    <!-- Бело-голубая палитра -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_blue_light">#E3F2FD</color>
+    <color name="primary_blue_dark">#1976D2</color>
+    <color name="accent_blue">#03A9F4</color>
+    <color name="light_blue">#BBDEFB</color>
+    <color name="very_light_blue">#F5F9FF</color>
+    <color name="ultra_light_blue">#F8FBFF</color>
+
+    <!-- Фон и текст -->
+    <color name="primaryColor">#2196F3</color>
+    <color name="primaryDarkColor">#1976D2</color>
+    <color name="accentColor">#03A9F4</color>
+    <color name="textColorPrimary">#333333</color>
+    <color name="textColorSecondary">#757575</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="cardBackground">#FFFFFF</color>
+
+    <!-- Дополнительные цвета для совместимости -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="background_blue_light">#E3F2FD</color>
+    <color name="background_blue_very_light">#F5F9FF</color>
+    <color name="blue_primary">#2196F3</color>
+    <color name="blue_dark">#1976D2</color>
+    <color name="blue_accent">#03A9F4</color>
+</resources>

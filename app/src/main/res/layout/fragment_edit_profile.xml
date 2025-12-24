@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Фиксированный AppBar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#E3F2FD"
+        android:elevation="4dp">
+
+        <androidx.appcompat.widget.Toolbar
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="#E3F2FD"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <Button
+                    android:id="@+id/btnEditBack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:padding="8dp"
+                    android:text="⬅️"
+                    android:textSize="18sp"
+                    android:textColor="#2196F3" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="✏️ Редактирование профиля"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#2196F3" />
+
+            </RelativeLayout>
+
+        </androidx.appcompat.widget.Toolbar>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Scrollable content -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:fillViewport="true"
+        android:background="#F5F9FF">
+
+        <LinearLayout
+            android:id="@+id/editProfileContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Основная форма -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#FFFFFF"
+                    android:padding="24dp"
+                    android:elevation="4dp"
+                    android:backgroundTint="#FFFFFF">
+
+                    <!-- Фамилия -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="📝 Фамилия"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2196F3"
+                        android:layout_marginBottom="8dp" />
+
+                    <EditText
+                        android:id="@+id/etEditLastName"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:hint="Иванов"
+                        android:textSize="16sp"
+                        android:padding="16dp"
+                        android:background="@drawable/edittext_background_blue"
+                        android:layout_marginBottom="20dp" />
+
+                    <!-- Имя -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="📝 Имя"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2196F3"
+                        android:layout_marginBottom="8dp" />
+
+                    <EditText
+                        android:id="@+id/etEditFirstName"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:hint="Иван"
+                        android:textSize="16sp"
+                        android:padding="16dp"
+                        android:background="@drawable/edittext_background_blue"
+                        android:layout_marginBottom="20dp" />
+
+                    <!-- Отчество с переключателем -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="8dp"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="📝 Отчество"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="#2196F3" />
+
+                        <TextView
+                            android:id="@+id/tvNoMiddleName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Нет отчества"
+                            android:textSize="14sp"
+                            android:textColor="#03A9F4"
+                            android:padding="12dp"
+                            android:background="@drawable/button_outline_blue"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                    </LinearLayout>
+
+                    <EditText
+                        android:id="@+id/etEditMiddleName"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:hint="Введите отчество"
+                        android:textSize="16sp"
+                        android:padding="16dp"
+                        android:background="@drawable/edittext_background_blue"
+                        android:layout_marginBottom="20dp" />
+
+                    <!-- Пол -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="👤 Пол"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2196F3"
+                        android:layout_marginBottom="12dp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="20dp">
+
+                        <Button
+                            android:id="@+id/btnEditMale"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="👨 Мужской"
+                            android:textSize="14sp"
+                            android:layout_marginEnd="8dp"
+                            android:background="@drawable/button_blue_gradient"
+                            android:textColor="#FFFFFF" />
+
+                        <Button
+                            android:id="@+id/btnEditFemale"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="👩 Женский"
+                            android:textSize="14sp"
+                            android:layout_marginStart="8dp"
+                            android:background="@drawable/button_outline_blue"
+                            android:textColor="#2196F3" />
+
+                    </LinearLayout>
+
+                    <!-- Дата рождения -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="📅 Дата рождения"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2196F3"
+                        android:layout_marginBottom="8dp" />
+
+                    <EditText
+                        android:id="@+id/etEditBirthDate"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:hint="Введите дату (дд.мм.гггг)"
+                        android:textSize="16sp"
+                        android:padding="16dp"
+                        android:background="@drawable/edittext_background_blue"
+                        android:layout_marginBottom="20dp"
+                        android:inputType="date" />
+
+                    <!-- Контактный телефон -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="📞 Контактный телефон"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2196F3"
+                        android:layout_marginBottom="8dp" />
+
+                    <EditText
+                        android:id="@+id/etEditPhone"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:hint="Введите номер телефона"
+                        android:textSize="16sp"
+                        android:padding="16dp"
+                        android:background="@drawable/edittext_background_blue"
+                        android:layout_marginBottom="20dp"
+                        android:inputType="phone" />
+
+                    <!-- Email -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="📧 Email"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2196F3"
+                        android:layout_marginBottom="8dp" />
+
+                    <EditText
+                        android:id="@+id/etEditEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:hint="Введите email"
+                        android:textSize="16sp"
+                        android:padding="16dp"
+                        android:background="@drawable/edittext_background_blue"
+                        android:layout_marginBottom="32dp"
+                        android:inputType="textEmailAddress" />
+
+                    <!-- Кнопки действий -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center">
+
+                        <Button
+                            android:id="@+id/btnEditCancel"
+                            android:layout_width="0dp"
+                            android:layout_height="56dp"
+                            android:layout_weight="1"
+                            android:text="Отмена"
+                            android:textSize="16sp"
+                            android:layout_marginEnd="12dp"
+                            android:background="@drawable/button_outline_blue"
+                            android:textColor="#2196F3" />
+
+                        <Button
+                            android:id="@+id/btnEditSave"
+                            android:layout_width="0dp"
+                            android:layout_height="56dp"
+                            android:layout_weight="1"
+                            android:text="💾 Сохранить"
+                            android:textSize="16sp"
+                            android:layout_marginStart="12dp"
+                            android:background="@drawable/button_blue_gradient"
+                            android:textColor="#FFFFFF"
+                            android:elevation="4dp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

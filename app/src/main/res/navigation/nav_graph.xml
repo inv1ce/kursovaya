@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/expensesFragment">
+
+    <!-- 🔥 ГЛАВНЫЙ ЭКРАН РАСХОДОВ -->
+    <fragment
+        android:id="@+id/expensesFragment"
+        android:name="com.example.carcost.ExpensesFragment"
+        android:label="@string/nav_expenses"
+        tools:layout="@layout/fragment_expenses">
+
+        <action
+            android:id="@+id/action_expensesFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+
+        <action
+            android:id="@+id/action_expensesFragment_to_addExpenseFragment"
+            app:destination="@id/addExpenseFragment" />
+
+        <action
+            android:id="@+id/action_expensesFragment_to_expenseDetailFragment"
+            app:destination="@id/expenseDetailFragment" />
+    </fragment>
+
+    <!-- 🔥 ДОБАВЛЕНИЕ РАСХОДА -->
+    <fragment
+        android:id="@+id/addExpenseFragment"
+        android:name="com.example.carcost.AddExpenseFragment"
+        android:label="@string/add_expense_button"
+        tools:layout="@layout/fragment_add_expense">
+
+        <action
+            android:id="@+id/action_addExpenseFragment_to_expensesFragment"
+            app:destination="@id/expensesFragment"
+            app:popUpTo="@id/expensesFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- 🔥 СТАТИСТИКА (бывший MyLearning) -->
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.example.carcost.StatisticsFragment"
+        android:label="Статистика"
+        tools:layout="@layout/fragment_statistics">
+
+        <action
+            android:id="@+id/action_statisticsFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+
+        <action
+            android:id="@+id/action_statisticsFragment_to_expensesFragment"
+            app:destination="@id/expensesFragment" />
+    </fragment>
+
+    <!-- 🔥 ОТЧЕТЫ (бывший Favorites) -->
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.example.carcost.ReportsFragment"
+        android:label="@string/nav_reports"
+        tools:layout="@layout/fragment_reports">
+
+        <action
+            android:id="@+id/action_reportsFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <!-- 🔥 ПРОФИЛЬ -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.carcost.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile">
+
+        <action
+            android:id="@+id/action_profileFragment_to_editProfileFragment"
+            app:destination="@id/editProfileFragment" />
+
+        <action
+            android:id="@+id/action_profileFragment_to_expensesFragment"
+            app:destination="@id/expensesFragment" />
+    </fragment>
+
+    <!-- 🔥 РЕДАКТИРОВАНИЕ ПРОФИЛЯ -->
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.example.carcost.EditProfileFragment"
+        android:label="@string/edit_profile"
+        tools:layout="@layout/fragment_edit_profile">
+
+        <action
+            android:id="@+id/action_editProfileFragment_to_profileFragment"
+            app:destination="@id/profileFragment"
+            app:popUpTo="@id/profileFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- 🔥 ДЕТАЛИ РАСХОДА (новый фрагмент) -->
+    <fragment
+        android:id="@+id/expenseDetailFragment"
+        android:name="com.example.carcost.ExpenseDetailFragment"
+        android:label="Детали расхода"
+        tools:layout="@layout/fragment_expense_detail">
+
+        <argument
+            android:name="expenseId"
+            app:argType="integer" />
+
+        <action
+            android:id="@+id/action_expenseDetailFragment_to_expensesFragment"
+            app:destination="@id/expensesFragment"
+            app:popUpTo="@id/expensesFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
